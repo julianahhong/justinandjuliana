@@ -13,8 +13,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Corinthia:wght@400;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=DM+Mono:wght@400&amp;family=Jost:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Corinthia:wght@400;700&amp;family=Mr+De+Haviland&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=DM+Mono:wght@400&amp;family=Jost:wght@500&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FBF7EF}
 a{color:#2F2B28;text-decoration:none}a:hover{color:#9A5B55}
@@ -36,7 +37,8 @@ input,textarea{font:inherit}input::placeholder,textarea::placeholder{font-varian
 @supports (animation-timeline: view()){.dev{animation:develop linear both;animation-timeline:view();animation-range:entry 0% cover 45%}.vine{animation:draw linear both;animation-timeline:view();animation-range:entry 10% cover 40%}.leafy{animation:appear linear both;animation-timeline:view();animation-range:entry 25% cover 50%}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 
-@media (max-width: 860px){.slot:empty{display:none !important}}
+.trio{container-type:inline-size}
+@container (max-width: 831px){.slot:empty{display:none !important}}
 h1,h2,.dear{text-wrap:balance}p{text-wrap:pretty}
 @media (max-width: 600px){
 .topnav{padding:12px 20px 8px !important;gap:6px 16px !important}
@@ -65,9 +67,9 @@ h1,h2,.dear{text-wrap:balance}p{text-wrap:pretty}
 <div style="background: #FBF7EF; color: #2F2B28; font-family: 'Newsreader', serif; min-width: 0; position: relative">
 <svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.06; mix-blend-mode: multiply; pointer-events: none; z-index: 0"><filter id="paper5"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#paper5)"></rect></svg>
 <nav class="topnav" aria-label="Main" style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 32px; padding: 16px 5vw">
-<a href="#top" aria-label="Juliana &amp; Justin, back to top" style="display: block; line-height: 0"><img src="assets/monogram.png" alt="J&amp;J" class="mono" style="display: block; height: 64px; width: auto"></a>
+<a href="#top" aria-label="Juliana &amp; Justin, back to top" style="display: block; line-height: 0"><img src="assets/monogram-chloe.png" alt="J&amp;J" class="mono" style="display: block; height: 64px; width: auto"></a>
 <div class="navlinks" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 32px; font-family: 'Newsreader', serif; font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.14em; font-size: 17px">
-<a href="#photos" style="padding: 12px 0">photos</a><a href="#travel" style="padding: 12px 0">plan your trip</a><a href="https://withjoy.com/contact/ts3Ljz9NZj" target="_blank" rel="noopener" style="padding: 12px 0">send your address</a>
+<a href="#photos" style="padding: 12px 0">photos</a><a href="#travel" style="padding: 12px 0">details</a><a href="https://withjoy.com/contact/ts3Ljz9NZj" target="_blank" rel="noopener" style="padding: 12px 0">add your address</a>
 </div>
 </nav>
 <header id="top" class="hero" style="position: relative; z-index: 1; height: 860px; overflow: hidden; background: #0E0C0A; color: #FBF6EE">
@@ -76,10 +78,7 @@ h1,h2,.dear{text-wrap:balance}p{text-wrap:pretty}
 <svg aria-hidden="true" style="position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: 980px; opacity: 0.15; mix-blend-mode: overlay; pointer-events: none"><filter id="grain5"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#grain5)"></rect></svg>
 <div style="position: absolute; left: 5vw; top: 84px; text-shadow: 0 2px 24px rgba(0,0,0,0.35)">
 <div style="font-family: 'Newsreader', serif; font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.14em; font-size: 19px; letter-spacing: 0.22em">we're getting married</div>
-<h1 style="margin: 44px 0 0; font-family: 'Corinthia', cursive; font-weight: 400; font-size: clamp(92px, 12.5vw, 210px); line-height: 0.92; letter-spacing: 0">
-<span style="display: block">Juliana</span>
-<span style="display: block; padding-left: 0.55em"><span style="color: #F3D19A">&amp;</span> Justin</span>
-</h1>
+<h1 style="margin: 28px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: clamp(76px, 10.4vw, 174px); line-height: 0.9; letter-spacing: -0.015em"><span style="display: block"><span style="font-style: normal">Juliana</span></span><span style="display: block; padding-left: 0.55em"><span style="font-style: normal"><span style="color: rgb(243, 209, 154)">&amp;</span> Justin</span></span></h1>
 </div>
 <div class="hero-bar" style="position: absolute; left: 5vw; right: 5vw; bottom: 34px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 32px; padding-top: 16px; border-top: 1px solid rgba(251,246,238,0.45)">
 <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 30px">Friday, September 10, 2027</span>
@@ -99,7 +98,7 @@ h1,h2,.dear{text-wrap:balance}p{text-wrap:pretty}
 <p style="margin: 22px 0 0; font-size: 21px; line-height: 1.7; color: #4A423B; max-width: 540px">We're getting married! It would mean so much to have you there with us to celebrate the start of our next chapter.</p>
 <p style="margin: 26px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; color: #4A423B">With love,</p>
 <div style="margin-top: 4px; display: flex; align-items: center; gap: 18px">
-<span style="font-family: 'Corinthia', cursive; font-size: 52px; line-height: 1; color: #9A5B55">Juliana &amp; Justin</span>
+<span style="font-family: 'Mr De Haviland', cursive; font-size: 60px; line-height: 1.1; color: #9A5B55">Juliana &amp; Justin</span>
 </div>
 </div>
 </div>
@@ -168,12 +167,12 @@ h1,h2,.dear{text-wrap:balance}p{text-wrap:pretty}
 <p style="margin: 26px 5vw 0; font-family: 'DM Mono', monospace; font-size: 12px; color: #A89C8D">scroll sideways for more →</p>
 </section>
 <section id="travel" style="position: relative; z-index: 1; padding: 104px 6vw 112px">
-<div style="max-width: 1120px; margin: 0 auto">
+<div class="trio" style="max-width: 1120px; margin: 0 auto">
 <div style="text-align: center">
 <h2 style="margin: 0; font-family: 'Corinthia', cursive; font-weight: 400; font-size: clamp(62px, 6.6vw, 100px); line-height: 1.05" class="evening">An evening <span class="garden" style="color: #9A5B55">in the garden</span></h2>
 <p style="margin: 22px auto 0; max-width: 460px; font-size: 18px; line-height: 1.7; color: #5C524A">The full schedule and RSVP will come with your invitation. For now, here's what to know.</p>
 </div>
-<div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 56px 56px; align-items: start">
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 56px 56px; align-items: start">
 <div style="text-align: center">
 <div class="slot" style="height: 210px; display: flex; align-items: flex-end; justify-content: center; margin-bottom: 28px"></div>
 <div style="font-family: 'Newsreader', serif; font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.16em; font-size: 15px; color: #9A5B55">friday, september 10 · 6 pm</div>
